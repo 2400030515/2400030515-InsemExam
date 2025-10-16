@@ -1,0 +1,18 @@
+.stdhome-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.stdhome-container h1 {
+  color: #333;
+}
+
+.stdhome-container p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.stdhome-container img {
+  width: 350px;
+  margin-top: 20px;
+}
